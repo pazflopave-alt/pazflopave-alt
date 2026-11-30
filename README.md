@@ -13,7 +13,7 @@ I am a Software Engineer focused on building functional, scalable web applicatio
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 #### 🔹 DevMetrics AI — Remote Team Analytics & Code Health Dashboard
 > *An AI-powered dashboard designed for remote engineering teams to track repository performance and automate code reviews.*
