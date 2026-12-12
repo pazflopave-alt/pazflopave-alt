@@ -11,7 +11,7 @@ I am a Software Engineer focused on building functional, scalable web applicatio
 - **Databases:** PostgreSQL, MongoDB
 - **Tools & Workflow:** Git, GitHub, Vercel, Render, VS Code
 
----
+-----
 #### Featured Projects
 
 #### 🔹 DevMetrics AI — Remote Team Analytics & Code Health Dashboard
