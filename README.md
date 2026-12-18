@@ -1,4 +1,4 @@
-IHi im Florencia Paredes Vejar, 
+IHi im Florencia Paredes , 
 Junior Software Engineer | Full-Stack & Systems Developer
 
 I am a Software Engineer focused on building functional, scalable web applications integrated with modern automation and management solutions. Passionate about clean code architecture, autonomous work in remote environments, and continuous learning.
@@ -25,3 +25,4 @@ I am a Software Engineer focused on building functional, scalable web applicatio
 ### Connect with Me
 - **LinkedIn:** www.linkedin.com/in/florencia-paredes-183588204
 - **Email:** pazflopave@gmail.com
+- **Phone:** +56 9 8823 3963
